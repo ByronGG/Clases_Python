@@ -3,7 +3,7 @@
 """
     El algoritmo de Dijkstra sirve para encontrar el camino más corto desde un nodo origen hasta todos los demás nodos de un grado ponderado (con pesos positivos).
 
-    Diklstra explora los caminos más baratos primero, actualizando las distancias mínimas conforme avanza.
+    Dijkstra explora los caminos más baratos primero, actualizando las distancias mínimas conforme avanza.
 
     Pasos al algoritmo:
         1. Inicialización:
