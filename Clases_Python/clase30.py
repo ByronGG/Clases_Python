@@ -11,7 +11,7 @@
             * Marca todos los demás nodos con una distancia infinita (∞)
         2. Visita el nodo más cercano (el que tenga la distancia miníma conocida).
         3. Actualiza las distancias de los vecinos del nodo actual.
-            * Si la nueva distancia calculada es menor que la enterior, actualizada.
+            * Si la nueva distancia calculada es menor que la anterior, actualizada.
         4. Marcar el nodo como visitado (ya se conoce su distancia mínima).
         5. Repetir los pasos 2 a 4 hasta visitar todos los nodos o alcanzar el destino.
 
@@ -33,7 +33,7 @@
 
     FAQ
     ¿Puedo usar Dijkstra con peso negativos?
-    No. Si hya pesos negativos, Dijkstra no garantiza el resultado correcto. En esos casos se usa el algoritmo Bellman-Ford
+    No. Si hay pesos negativos, Dijkstra no garantiza el resultado correcto. En esos casos se usa el algoritmo Bellman-Ford
 
     ¿Dikstra encuentra solo el camino más corto a un nodo o a todos?
     Encuentra la distancia más corta desde el nodo origen hacia TODOS los demás nodos.
@@ -71,7 +71,7 @@ def agregar_arista(grafo, u, v, peso, dirigido=False):
 """
 
 def dijkstra(grafo, origen):
-    """Calcula la distnai mímima desde 'origen' a todos los nodos usando dijstra
+    """Calcula la distnai mímima desde 'origen' a todos los nodos usando dijkstra
     
     Retorna:
     dist -> dict:nodo -> distancia mínima
