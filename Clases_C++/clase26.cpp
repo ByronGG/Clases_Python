@@ -57,3 +57,31 @@ int binaria(const int a[], int izq, int der, int v){
         Escribe una función recursiva para sacar la potencia de n 
 */
 
+
+int funcionRecursiva(int n, int potencia) {
+    
+    
+
+    if (potencia == 0){
+        return 1;
+
+    }
+    else {
+        
+        return n * funcionRecursiva(n, potencia - 1);
+        
+    }
+
+}
+
+
+int main() {
+
+    int n = 2;
+    int potencia = 3;
+
+    cout << funcionRecursiva(n, potencia) << endl;
+
+
+
+}
