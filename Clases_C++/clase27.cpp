@@ -143,4 +143,17 @@ int main(){
 
 /*
     TAREA - Frecuencia de palabras. Lee un texto y muestra cuántas veces aparece cada palabra!!
+
 */
+
+#include <sstream>
+#include <unordered_map>
+unordered_map<string, int> frecuencia(const string& texto){
+    unordered_map<string, int> f;
+    istringstream in(texto);
+    string palabra;
+    while (in >> palabra) f[palabra]++;     // aquí sí conviene que [] cree la clave en 0
+    return f;
+}
+
+// fruencia ("el gato y el perro") -> el: 2, gato:1, y:1, perro: 1

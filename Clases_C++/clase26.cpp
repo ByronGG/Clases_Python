@@ -59,29 +59,23 @@ int binaria(const int a[], int izq, int der, int v){
 
 
 int funcionRecursiva(int n, int potencia) {
-    
-    
-
     if (potencia == 0){
         return 1;
-
     }
-    else {
-        
-        return n * funcionRecursiva(n, potencia - 1);
-        
+    else {    
+        return n * funcionRecursiva(n, potencia); 
     }
+}
 
+long long potencia(long long x, int num){
+    if (num == 0) return 1;
+    long long mitad = potencia(x, num / 2);     // se calcula UNA vez
+    return (num % 2 == 0) ? mitad * mitad : mitad * mitad * x;
 }
 
 
 int main() {
-
     int n = 2;
     int potencia = 3;
-
     cout << funcionRecursiva(n, potencia) << endl;
-
-
-
 }
