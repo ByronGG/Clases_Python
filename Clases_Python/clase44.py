@@ -47,5 +47,26 @@ def insercion(a):
         a[j + 1] = actual
 
 """
-    Tarea: Burbuja que se detiene sola. Modifica burbuja para que termine en cuanto una pasada completa no haga intercambios. ¿Cuál es su complejidad con una lista ya ordenada?
+    Tarea: Burbuja que se detiene sola. Modifica burbuja para que termine en 
+    cuanto una pasada completa no haga intercambios. ¿Cuál es su complejidad 
+    con una lista ya ordenada?
 """
+
+def burbuja(a):
+    n = len(a)
+    for i in range(n - 1):
+        intercambio = False
+        for k in range (n - 1 - i):
+            if a[k] > a[k + 1]:
+                a[k], a[k + 1] = a[k + 1], a[k]
+                intercambio = True
+            if intercambio == False:
+                break
+
+
+# def burbuja(a):
+#    n = len(a)
+#    for i in range(n - 1):
+#        for j in range(n - 1 - i):
+#            if a[j] > a[j + 1]:
+#                a[j], a[j + 1] = a[j + 1], a[j]
